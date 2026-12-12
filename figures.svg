@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 494" width="920" height="494" role="img" aria-labelledby="name description">
+ <title id="name">How cycle length and a bridge change the quota threshold</title>
+ <desc id="description">Top left S, a chain of three triangles. Top right F, a square at one end. Bottom left F, a square with opposite junctions. Bottom right S, two pairs of triangles joined by a two-edge path. Red dots are the attachment vertices.</desc>
+ <defs>
+  <circle id="dot" r="5.2" fill="#163348"/>
+  <circle id="mark" r="7.8" fill="#b83e24" stroke="white" stroke-width="2.1"/>
+  <style>
+  .graph{stroke:#163348;stroke-width:3;stroke-linejoin:round;fill:none}
+  .title{font:600 18px 'Segoe UI',sans-serif;fill:#163348}
+  .key{font:14px 'Segoe UI',sans-serif;fill:#536778}
+  .size{font:italic 600 22px Georgia,serif;text-anchor:middle}
+  </style>
+ </defs>
+ <rect width="920" height="494" rx="15" fill="#f8faf9"/>
+ <path stroke="#d2deda" d="M460 21V421M24 220H896M24 438H896"/>
+ <g transform="translate(0 0)">
+  <text class="title" x="28" y="39">Three triangles</text>
+  <circle fill="#f2e3da" cx="408" cy="33" r="19"/><text class="size" fill="#97361e" x="408" y="40">S</text>
+  <path class="graph" d="M69 96L69 179L168 148Z M168 148L228 70L288 148Z M288 148L387 96L387 179Z"/>
+  <use href="#dot" x="69" y="96"/><use href="#dot" x="69" y="179"/><use href="#dot" x="228" y="70"/>
+  <use href="#dot" x="387" y="96"/><use href="#dot" x="387" y="179"/>
+  <use href="#mark" x="168" y="148"/><use href="#mark" x="288" y="148"/>
+ </g>
+ <g transform="translate(460 0)">
+  <text class="title" x="28" y="39">Longer terminal cycle</text>
+  <circle fill="#d7ede8" cx="408" cy="33" r="19"/><text class="size" fill="#05665a" x="408" y="40">F</text>
+  <path class="graph" d="M57 96L57 179L156 148Z M156 148L216 70L276 148Z M276 148L322 76L397 111L351 183Z"/>
+  <use href="#dot" x="57" y="96"/><use href="#dot" x="57" y="179"/><use href="#dot" x="216" y="70"/>
+  <use href="#dot" x="322" y="76"/><use href="#dot" x="397" y="111"/><use href="#dot" x="351" y="183"/>
+  <use href="#mark" x="156" y="148"/><use href="#mark" x="276" y="148"/>
+ </g>
+ <g transform="translate(0 220)">
+  <text class="title" x="28" y="39">Opposite junctions</text>
+  <circle fill="#d7ede8" cx="408" cy="33" r="19"/><text class="size" fill="#05665a" x="408" y="40">F</text>
+  <path class="graph" d="M65 87L65 175L166 131Z M166 131L228 69L290 131L228 193Z M290 131L391 87L391 175Z"/>
+  <use href="#dot" x="65" y="87"/><use href="#dot" x="65" y="175"/><use href="#dot" x="228" y="69"/><use href="#dot" x="228" y="193"/>
+  <use href="#dot" x="391" y="87"/><use href="#dot" x="391" y="175"/>
+  <use href="#mark" x="166" y="131"/><use href="#mark" x="290" y="131"/>
+ </g>
+ <g transform="translate(460 220)">
+  <text class="title" x="28" y="39">Two bouquets at distance two</text>
+  <circle fill="#f2e3da" cx="408" cy="33" r="19"/><text class="size" fill="#97361e" x="408" y="40">S</text>
+  <path class="graph" d="M72 68L155 68L145 131Z M145 131L72 194L155 194Z M145 131H311 M311 131L301 68L384 68Z M311 131L301 194L384 194Z"/>
+  <use href="#dot" x="72" y="68"/><use href="#dot" x="155" y="68"/><use href="#dot" x="72" y="194"/><use href="#dot" x="155" y="194"/>
+  <use href="#dot" x="301" y="68"/><use href="#dot" x="384" y="68"/><use href="#dot" x="301" y="194"/><use href="#dot" x="384" y="194"/>
+  <use href="#dot" x="228" y="131"/>
+  <use href="#mark" x="145" y="131"/><use href="#mark" x="311" y="131"/>
+  <g class="key" text-anchor="middle"><text x="162" y="114">0</text><text x="228" y="114">1</text><text x="294" y="114">2</text></g>
+ </g>
+ <use href="#mark" x="35" y="466"/>
+ <text class="key" x="52" y="471">Junctions</text>
+ <text class="key" x="210" y="471">S = (k⁴ / ln k)¹⁄³</text>
+ <text class="key" x="483" y="471">F = (k³ / ln k)¹⁄²</text>
+ <text class="key" x="888" y="471" text-anchor="end">Growth up to constants</text>
+</svg>
