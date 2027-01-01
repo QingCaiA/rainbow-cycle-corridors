@@ -1,8 +1,8 @@
-# Rainbow cycle chains with prescribed colour counts
+# Rainbow quota thresholds for three cycles and for two linked bouquets
 
 [中文说明](README.zh-CN.md) · [Paper](PAPER.md) · [Proof index](CLAIMS.md) · [Prior work](PRIORITY.md) · [Verification](verification/check.txt)
 
-**Subdividing even one edge changes the growth order for the loose chain of three triangles.** A separate family, two bouquets of triangles joined by a two-edge path, exhibits the smaller order without containing the original chain.
+In a chain of three fixed cycles, the threshold for avoiding a rainbow copy has the triangle order unless all three cycles are triangles. Subdividing any one edge of the three-triangle chain raises the order. Two bouquets joined by a path of length two attain the smaller order when each contains at least two triangles.
 
 For a fixed graph $H$, let $g(H,k)$ be the least $N$ such that for every $n\ge N$ and every ordered vector of $k$ nonnegative integers summing to $\binom n2$, some edge-colouring of $K_n$ realizes these exact counts and has no rainbow copy of $H$. All edges of the copy have to be differently coloured. Copies need not be induced. This is [Wu and Yan, Definition 1.3 and Question 1.5](https://arxiv.org/pdf/2309.05606v1#page=2).
 
